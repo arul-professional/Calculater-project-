@@ -21,6 +21,6 @@ A sleek, lightweight, and responsive Calculator built using plain **HTML5**, **C
 
 1. **Clone or Download** this repository:
    ```bash
-   git clone [https://github.com/arul-professional/calculator-project.git](https://github.com/your-username/calculator-project.git)
+   git clone [https://github.com/arul-professional/calculator-project.git]
 
   
